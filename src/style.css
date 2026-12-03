@@ -33,6 +33,12 @@ Base CSS =======================================================
   font-family: sans-serif;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   margin: 0;
   background-color: var(--color-background);
