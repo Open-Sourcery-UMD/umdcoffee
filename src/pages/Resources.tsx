@@ -10,7 +10,6 @@ export default function Resources() {
         className="resources-spotlight"
         id="spotlight-recipes"
         aria-labelledby="spotlight-recipes-heading"
-        tabIndex={-1}
       >
         <h2 id="spotlight-recipes-heading">Spotlight recipes</h2>
       </section>
