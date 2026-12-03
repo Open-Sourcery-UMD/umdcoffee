@@ -1,31 +1,49 @@
 .reusable-card {
   display: flex;
-  align-items: center;
-  gap: 1.5rem;
+  align-items: flex-start;
+  gap: 1.25rem;
+  box-sizing: border-box;
+  box-shadow: var(--shadow-card);
+  border: var(--border-card);
   border-radius: var(--radius-card);
-  background: var(--color-background);
-  padding: 1.5rem;
-  width: 50%;
+  background-color: var(--color-background);
+  padding: 1.75rem;
 }
 
 .reusable-card-icon {
   display: grid;
+  flex: none;
   place-items: center;
   border-radius: 50%;
-  background: var(--color-accent);
-  color: var(--color-mocha);
-  width: 3.5rem;
-  height: 3.5rem;
-  transform: translate(0px, -40px);
+  background-color: var(--color-accent);
+  width: 52px;
+  height: 52px;
+  color: var(--color-secondary);
+}
+
+.reusable-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-width: 0;
 }
 
 .reusable-card-content h3 {
-  padding-bottom: 16px;
-  color: var(--color-foreground);
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
 }
 
 .reusable-card-content p {
-  color: var(--color-mocha);
-  font-size: var(--text-base);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.reusable-card-content .button {
+  white-space: normal;
+}
+
+@media (max-width: 480px) {
+  .reusable-card {
+    flex-direction: column;
+  }
 }

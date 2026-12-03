@@ -8,7 +8,7 @@
 }
 
 .member-card .card-image {
-  height: 310px;
+  height: 293px;
 }
 
 .member-card .card-image img {
@@ -20,8 +20,8 @@
 
 .member-card .card-content {
   align-items: flex-start;
-  gap: 1.25rem;
-  padding: 1.75rem 2rem 2rem;
+  gap: 1rem;
+  padding: 2.25rem;
 }
 
 .card-icon-badge {
@@ -30,20 +30,24 @@
   align-items: center;
   border-radius: 50%;
   background-color: var(--color-accent);
-  width: 42px;
-  height: 42px;
+  width: 52px;
+  height: 52px;
   color: var(--color-secondary);
+}
+
+.member-card .card-content-body {
+  gap: 1rem;
 }
 
 .member-card .card-content-body h3 {
   color: var(--color-background);
-  font-size: 1.5rem;
+  font-size: var(--text-2xl);
 }
 
 .member-card .card-content-body p {
   color: var(--color-background);
-  font-size: 0.95rem;
-  line-height: 1.5;
+  font-size: var(--text-lg);
+  line-height: 1.2;
 }
 
 @media (max-width: 768px) {

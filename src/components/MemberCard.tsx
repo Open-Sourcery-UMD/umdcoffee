@@ -13,7 +13,7 @@ export default function MemberCard() {
       </div>
       <div className="card-content">
         <div className="card-icon-badge" aria-hidden="true">
-          <Users size={22} />
+          <Users size={28} />
         </div>
         <div className="card-content-body">
           <h3>Join as a member</h3>

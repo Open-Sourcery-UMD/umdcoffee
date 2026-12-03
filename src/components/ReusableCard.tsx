@@ -7,7 +7,7 @@ interface ReusableCardProps {
   title: string;
   description: string;
   buttonLabel: string;
-  onButtonClick?: () => void;
+  href: string;
 }
 
 export default function ReusableCard({
@@ -15,17 +15,18 @@ export default function ReusableCard({
   title,
   description,
   buttonLabel,
+  href,
 }: ReusableCardProps) {
   return (
-    <section className="reusable-card">
-      <div className="reusable-card-icon">
+    <div className="reusable-card">
+      <div className="reusable-card-icon" aria-hidden="true">
         {icon}
       </div>
       <div className="reusable-card-content">
         <h3>{title}</h3>
         <p>{description}</p>
-        <Button>{buttonLabel}</Button>
+        <Button href={href}>{buttonLabel}</Button>
       </div>
-    </section>
+    </div>
   );
 }
