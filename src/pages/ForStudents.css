@@ -1,0 +1,25 @@
+.ways-to-involve-section {
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+  width: 100%;
+  max-width: 1280px;
+}
+
+.ways-to-involve-heading {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+}
+
+.ways-to-involve-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .ways-to-involve-grid {
+    grid-template-columns: 1fr;
+  }
+}
