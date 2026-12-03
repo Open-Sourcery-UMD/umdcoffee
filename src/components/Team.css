@@ -1,60 +1,84 @@
 /* Team styles (ABOUT-4). Only Team.tsx and its single-use children add rules here. */
-.card-container {
-    padding-top: 12px;
-    padding-bottom: 12px;
-    gap: 28px;
-    display: flex;
-    flex-wrap: wrap;
+.team h2 {
+  margin-bottom: 24px;
+  font-size: var(--text-2xl);
 }
 
-.officer-card {
-    width: 208px;
-    border-radius: 12px;
-    border: 1px;
-    border-style: solid;
-    border-bottom-color: var(--color-secondary);
-    box-shadow: 0px 4px 4px #00000040;
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 208px);
+  justify-content: center;
+  gap: 28px;
+  margin: 0;
+  padding: 12px 0;
+  list-style: none;
 }
 
-.hello-band {
-    background-color: var(--color-accent);
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-    padding-top: 12px;
-    padding-bottom: 12px;
-    text-align: center;
+.team-tag {
+  transform: rotate(-1.5deg);
+  box-shadow: var(--shadow-card);
+  border: var(--border-card);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  text-align: center;
 }
 
-.hello-text {
-    color: var(--color-background);
-    font-weight: 700;
-    font-size: 13.33px;
-    line-height: 100%;
-    letter-spacing: 20%;
-    margin-bottom: 0px;
+.team-tag:nth-child(even) {
+  transform: rotate(1.5deg);
 }
 
-.officer-card-content {
-    text-align: center;
-    padding-top: 20px;
-    padding-right: 16px;
-    padding-bottom: 20px;
-    padding-left: 16px;
-    gap: 10px;
+.team-tag p {
+  margin: 0;
 }
 
-.role-text {
-    font-weight: 700;
-    color: var(--color-accent);
-    font-size: 16;
-    margin-top: 4px;
-    margin-bottom: 4px;
+.team-tag .team-tag-hello {
+  background-color: var(--color-accent);
+  padding: 12px 0;
+  color: var(--color-background);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  line-height: 1;
+  letter-spacing: 0.2em;
 }
 
-.usual-order {
-    border-top: 1px;
-    border-top-style: dashed;
-    border-color: #4E2E1866;
-    padding-top: 12px;
-    gap: 2px;
+.team-tag-body {
+  display: grid;
+  gap: 10px;
+  padding: 20px 16px;
+}
+
+.team-tag-photo {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  box-sizing: border-box;
+  border: var(--border-card);
+  border-radius: 50%;
+  background-color: color-mix(in srgb, var(--color-primary) 25%, transparent);
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  font-weight: 700;
+  font-size: var(--text-2xl);
+}
+
+.team-tag h3 {
+  font-size: var(--text-lg);
+}
+
+.team-tag-role {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.team-tag-order {
+  display: grid;
+  gap: 2px;
+  border-top: 1px dashed color-mix(in srgb, var(--color-secondary) 40%, transparent);
+  padding-top: 12px;
+}
+
+.team-tag-order p {
+  font-weight: 700;
+  font-size: var(--text-sm);
 }
