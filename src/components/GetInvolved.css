@@ -1,0 +1,43 @@
+.get-involved {
+  padding: 2.5rem 2rem 1.5rem;
+}
+
+.get-involved h2 {
+  margin: 0 0 2rem;
+  font-size: var(--text-2xl);
+}
+
+.get-involved-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 560fr) minmax(0, 608fr);
+  gap: 2.5rem;
+}
+
+.get-involved-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 4px 6px;
+}
+
+.get-involved-links > * {
+  flex: 1 0 auto;
+}
+
+.get-involved-links > :nth-child(1) {
+  transform: rotate(-0.75deg);
+}
+
+.get-involved-links > :nth-child(2) {
+  transform: rotate(0.75deg);
+}
+
+.get-involved-links > :nth-child(3) {
+  transform: rotate(-0.5deg);
+}
+
+@media (max-width: 768px) {
+  .get-involved-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

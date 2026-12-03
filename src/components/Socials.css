@@ -31,6 +31,10 @@
 }
 
 @media (min-width: 768px) {
+  .socials h2 {
+    font-size: var(--text-5xl);
+  }
+
   .socials {
     flex-direction: row;
     justify-content: space-between;
