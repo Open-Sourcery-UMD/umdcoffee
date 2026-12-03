@@ -1,6 +1,7 @@
 import JoinHero from '../components/JoinHero';
 import MemberCard from '../components/MemberCard';
 import InvolvementCards from '../components/InvolvementCards';
+import Socials from '../components/Socials';
 import './ForStudents.css';
 
 export default function ForStudents() {
@@ -16,13 +17,9 @@ export default function ForStudents() {
 
       <section className="ways-to-involve-section">
         <h2 className="ways-to-involve-heading">Ways to get involved</h2>
-
         <div className="ways-to-involve-grid">
           <div className="ways-left-column">
             <MemberCard
-              onButtonClick={() =>
-                openExternalLink('https://terplink.umd.edu/organization/coffee')
-              }
             />
           </div>
 
@@ -35,6 +32,8 @@ export default function ForStudents() {
           </div>
         </div>
       </section>
+
+      <Socials />
     </>
   );
 }
