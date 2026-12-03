@@ -1,10 +1,11 @@
 import JoinHero from '../components/JoinHero';
 import MemberCard from '../components/MemberCard';
+import InvolvementCards from '../components/InvolvementCards';
 import './ForStudents.css';
 
 export default function ForStudents() {
-  const handleTerplinkClick = () => {
-    window.open('https://terplink.umd.edu/organization/coffee', '_blank', 'noopener,noreferrer');
+  const openExternalLink = (url: string) => {
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -18,11 +19,19 @@ export default function ForStudents() {
 
         <div className="ways-to-involve-grid">
           <div className="ways-left-column">
-            <MemberCard onButtonClick={handleTerplinkClick} />
+            <MemberCard
+              onButtonClick={() =>
+                openExternalLink('https://terplink.umd.edu/organization/coffee')
+              }
+            />
           </div>
 
           <div className="ways-right-column">
-            {/* Right-side stacked cards will go here later */}
+            <InvolvementCards
+              onBaristaClick={() => openExternalLink('#')}
+              onBoardClick={() => openExternalLink('#')}
+              onCalendarClick={() => openExternalLink('#')}
+            />
           </div>
         </div>
       </section>

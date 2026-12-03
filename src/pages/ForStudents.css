@@ -18,11 +18,17 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
-  align-items: start;
+  align-items: stretch; /* Changed from 'start' so both columns match height */
 }
 
 .ways-left-column {
   display: flex;
+  width: 100%;
+}
+
+.ways-right-column {
+  display: flex;
+  flex-direction: column;
   width: 100%;
 }
 
