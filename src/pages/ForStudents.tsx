@@ -1,5 +1,6 @@
 import JoinHero from '../components/JoinHero';
 import MemberCard from '../components/MemberCard';
+import Socials from '../components/Socials';
 import './ForStudents.css';
 
 export default function ForStudents() {
@@ -26,6 +27,8 @@ export default function ForStudents() {
           </div>
         </div>
       </section>
+
+      <Socials />
     </>
   );
 }
