@@ -1,4 +1,5 @@
 import ResourcesHero from '../components/ResourcesHero';
+import BaristaCta from '../components/BaristaCta';
 
 export default function Resources() {
   return (
@@ -13,6 +14,7 @@ export default function Resources() {
       >
         <h2 id="spotlight-recipes-heading">Spotlight recipes</h2>
       </section>
+      <BaristaCta />
     </>
   );
 }
